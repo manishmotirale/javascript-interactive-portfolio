@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  color: #333;
+  padding: 30px;
+  transition: 0.4s;
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  color: #1976d2;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SECTIONS */
+section {
+  background: white;
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #1976d2;
+  margin-bottom: 15px;
+}
+
+/* PROFILE */
+.profile {
+  text-align: center;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #1976d2;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SLIDER */
+#slider {
+  width: 100%;
+  max-width: 360px;
+  height: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* TODO */
+#taskInput {
+  width: 70%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#taskList {
+  margin-top: 15px;
+  list-style: none;
+}
+
+#taskList li {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* FORM */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 100px;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background: linear-gradient(135deg, #121212, #1e1e1e);
+  color: white;
+}
+
+.dark-mode header,
+.dark-mode section {
+  background: #1f1f1f;
+}
+
+.dark-mode h1,
+.dark-mode h2 {
+  color: #90caf9;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background: #2b2b2b;
+  color: white;
+  border: 1px solid #555;
+}

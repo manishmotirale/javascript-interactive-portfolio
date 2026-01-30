@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Interactive Portfolio</h1>
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  </header>
+
+  <!-- PROFILE SECTION -->
+  <section class="profile">
+    <img src="images/image.png" alt="Profile Photo" class="profile-img">
+    <h2>Manish Motirale</h2>
+    <p>Computer Engineering Student | Web Developer</p>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section>
+    <h2>About Me</h2>
+    <button onclick="toggleAbout()">Show / Hide</button>
+    <p id="about">
+      I am passionate about building interactive and user-friendly websites
+      using modern web technologies like JavaScript.
+    </p>
+  </section>
+
+  <!-- IMAGE SLIDER -->
+  <section>
+    <h2>Project Highlights</h2>
+    <img id="slider" src="images/slide1.png" alt="Project Image">
+    <br><br>
+    <button onclick="prevImage()">Previous</button>
+    <button onclick="nextImage()">Next</button>
+  </section>
+
+  <!-- TODO LIST -->
+  <section>
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section>
+    <h2>Contact Me</h2>
+    <form onsubmit="validateForm(event)">
+      <input type="email" id="email" placeholder="Enter email">
+      <br><br>
+      <textarea id="message" placeholder="Enter message"></textarea>
+      <br><br>
+      <button type="submit">Send</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
